@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            margin: auto;
+            width: 50%;
+            padding: 30px;
+            background: #e2e2e2;
+        }
+    </style>
+    <link href="./dist/style.css" rel="stylesheet">
+
+</head>
+<body>
+    <div class="container">
+        <h1 data-th-text="${name}">Welcome to homepage</h1>
+        <p>Youtube Channel : <span data-th-text="${youtubechannel}"></span></p>
+        <p>Github Repo link : <span th:text="${githubrepo}"></span></p>
+        <a th:href="${githubrepo}">Click here to open</a>
+        <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Atque vel iure debitis ex quae, saepe nihil repellat tenetur! 
+            Sapiente sit similique veniam labore, commodi saepe dolorum illum assumenda soluta aliquid cupiditate, aliquam cumque! 
+            Commodi, corporis deserunt nihil, officiis eos assumenda nostrum quis nesciunt quaerat obcaecati quae veniam hic minima debitis!
+        </p>
+    </div>
+</body>
+</html>
